@@ -6,7 +6,7 @@
 
 > The template determines how system instructions, user messages, conversation history, tool calls, and model responses are structured before being passed to the model.
 
-| Variable | Description |
+| **Variable** | **Description** |
 | :--- | :--- |
 | `{{ .System }}` | System Prompt; defines the model's behavior and instructions. |
 | `{{ .Prompt }}` | User Prompt; contains the current user input. |
@@ -21,7 +21,7 @@
 
 Each message contains information about its role and content.
 
-| Property | Description |
+| **Property** | **Description** |
 | :--- | :--- |
 | `{{ .Role }}` | Message role (`system`, `user`, `assistant`, or `tool`). |
 | `{{ .Content }}` | Actual message content. |
@@ -82,7 +82,7 @@ Searches the web for information.
 
 > Ollama uses Go's text/template syntax, which supports variables, conditions, loops, and functions.
 
-| Syntax | Description |
+| **Syntax** | **Description** |
 | --- | --- |
 | `{{ if .System }}` | Executes a block if the condition is true. |
 | `{{ else }}` | Executes an alternative block. |
@@ -110,5 +110,56 @@ No system prompt provided.
 {{ .Role }}: {{ .Content }}
 {{ end }}
 ```
+
+### Buit-in Functions
+
+> Go templates provide several built-in functions for conditional operations and data handling.
+
+| **Function** | **Description** |
+| --- | --- |
+| `eq` | Checks equality. |
+| `ne` | Checks inequality. |
+| `lt` | Checks whether a value is less than another. |
+| `le` | Checks whether a value is less than or equal to another. |
+| `gt` | Checks whether a value is greater than another. |
+| `ge` | Checks whether a value is greater than or equal to another. |
+| `and` | Logical AND. |
+| `or` | Logical OR. |
+| `not` | Logical NOT. |
+| `len` | Returns the length of a collection or string. |
+| `index` | Accesses an element by index or key. |
+| `slice` | Creates a slice from a collection. |
+| `print` | Formats and combines values. |
+| `printf` | Formats values using a format string. |
+| `println` | Prints values with a newline. |
+| `json` | Serializes a value into JSON (Ollama-provided function). |
+
+**Example:**
+
+```go
+{{ if eq .Role "user" }}
+User message detected.
+{{ end }}
+```
+
+### Fill-in-the-Middle (FIM)
+
+> FIM is a technique commonly used by code-completion models to generate missing content between a prefix and a suffix.
+
+The model generates the missing content between the prefix and suffix.
+
+> The exact template format depends on the model architecture and its expected conversation format.
+
+> Special tokens such as <|im_start|>, <|im_end|>, <|fim_prefix|>, and <|fim_suffix|> are model-specific and must match the model's training format.
+
+> For an existing model, its original template can be inspected using:
+
+```bash
+ollama show --modelfile MODEL_NAME
+```
+
+> Avoid replacing a model's original template unless you understand its expected formatting and special tokens.
+
+**Note:** The variables within `.Messages` and `.Tools` are actually fields of the respective objects, not independent global variables. Furthermore, their precise structure and the method for implementing tool calling must align with the model's specific template.
 
 ---
