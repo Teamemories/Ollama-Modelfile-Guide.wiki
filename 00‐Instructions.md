@@ -16,3 +16,5 @@
 |  `REQUIRES`  | Specify the minimum Ollama version          |
 
 > **Syntax notes:** Modelfile instruction keywords are case-insensitive, and instructions may appear in any order. `FROM` is conventionally placed first for readability. Values, parameter names, model identifiers, and `MESSAGE` roles should retain their documented spelling; the `MESSAGE` roles are `system`, `user`, and `assistant`.
+
+---
