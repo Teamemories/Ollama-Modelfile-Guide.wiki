@@ -80,31 +80,6 @@ At $T=1$, this is the standard Softmax function. Lower values sharpen the distri
 
 Temperature therefore controls how strongly differences between logits affect the resulting probability distribution.
 
-```python
-import numpy as np
-
-logits = np.array([4, 2, 1, 0])
-
-def softmax_temperature(logits, temperature):
-    scaled = logits / temperature
-
-    exp_values = np.exp(scaled - np.max(scaled))
-
-    probabilities = exp_values / exp_values.sum()
-
-    return probabilities
-
-for t in [0.1, 0.5, 0.7, 1.0, 1.5, 2.0]:
-    probabilities = softmax_temperature(logits, t)
-
-    print(f"Temperature = {t}")
-
-    for p in probabilities:
-        print(f"{p * 100:.2f}%")
-
-    print("-" * 30)
-```
-
 #### 4. Choosing a Temperature in Ollama
 
 | Application                    | Suggested Temperature |
