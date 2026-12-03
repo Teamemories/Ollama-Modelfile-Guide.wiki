@@ -84,7 +84,7 @@ Temperature therefore controls how strongly differences between logits affect th
 
 | Application                    | Suggested Temperature |
 | :----------------------------- | :-------------------: |
-| (Data Extraction)              |       0.0 - 0.2       |
+| Data Extraction              |       0.0 - 0.2       |
 | Data Analysis                  |       0.1 - 0.4       |
 | Programming                    |       0.1 - 0.5       |
 | Answering Scientific Questions |       0.2 - 0.5       |
