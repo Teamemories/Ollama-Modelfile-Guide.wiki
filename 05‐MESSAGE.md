@@ -20,3 +20,5 @@ MESSAGE assistant Hi. How can I help you?
 ```
 
 > This feature provides example conversations that guide the model toward a desired response style.
+
+---
