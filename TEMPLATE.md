@@ -1,4 +1,4 @@
-# TEMPLATE
+## TEMPLATE
 
 > `TEMPLATE` defines the structure of the prompt sent to the model.
 
