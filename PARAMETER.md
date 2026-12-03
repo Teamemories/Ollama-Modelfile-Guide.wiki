@@ -273,14 +273,13 @@ The original Tail-Free Sampling (TFS) method uses discrete derivatives of the so
 Greedy decoding selects the token with the highest probability at each step:
 
 $$
-x_t = x_k,\quad
-P(x_k \mid x_{<t}) \ge P(x_j \mid x_{<t}) \quad \forall j
+x_t = \max_i P(x_i \mid x_1,\ldots,x_{t-1})
 $$
 
 Sampling instead draws a token from the probability distribution:
 
 $$
-x_t \sim Categorical(P(\cdot \mid x_{<t}))
+x_t \sim \mathrm{Categorical}(p_1,\ldots,p_n)
 $$
 
 - **Sampling**
