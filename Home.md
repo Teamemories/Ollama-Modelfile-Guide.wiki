@@ -4,6 +4,7 @@
 
 ## Table of Contents
 
+- [Modelfile Instructions](#modelfile-instructions)
 - [FROM](#from)
   - [Advanced FROM Usage](#advanced-from-usage)
 - [PARAMETER: Generation and Runtime Parameters](#parameter-generation-and-runtime-parameters)
