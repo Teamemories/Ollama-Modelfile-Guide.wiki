@@ -11,3 +11,5 @@
 | `{{ .Prompt }}`   | User Prompt                |
 
 > The exact template format depends on the model architecture and its expected conversation format.
+
+---
