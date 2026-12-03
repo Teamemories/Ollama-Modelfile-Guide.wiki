@@ -4,7 +4,6 @@
 
 ## Table of Contents
 
-- [Modelfile Instructions](#modelfile-instructions)
 - [PARAMETER: Generation and Runtime Parameters](#parameter-generation-and-runtime-parameters)
   - [Sampling Parameters](#sampling-parameters)
   - [Repetition Parameters](#repetition-parameters)
