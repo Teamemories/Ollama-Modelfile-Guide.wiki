@@ -25,3 +25,16 @@
 - [REQUIRES](#requires)
 - [Building, Running, and Inspecting Models](#building-running-and-inspecting-models)
 - [References](#references)
+
+## References
+
+- [Ollama Modelfile Reference](https://github.com/ollama/ollama/blob/main/docs/modelfile.mdx)
+- [Ollama: Importing Models](https://github.com/ollama/ollama/blob/main/docs/import.mdx)
+- [Ollama Modelfile Parser](https://github.com/ollama/ollama/blob/main/parser/parser.go)
+- [Ollama Create Command Implementation](https://github.com/ollama/ollama/blob/main/cmd/create_safetensors.go)
+- [Ollama API Types](https://github.com/ollama/ollama/blob/main/api/types.go)
+- [llama.cpp Sampling Documentation](https://github.com/ggml-org/llama.cpp/blob/master/examples/main/README.md)
+
+> Ollama's Modelfile syntax and supported options evolve over time. Check the official reference and the source code for the exact Ollama version installed on your system before relying on version-sensitive features.
+
+---
