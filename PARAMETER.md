@@ -447,13 +447,13 @@ Perplexity is a metric used to describe a model's uncertainty when predicting th
 Perplexity is the exponential of entropy. With natural logarithms:
 
 $$
-\operatorname{PPL}(P) = e^{H(P)}
+\mathrm{PPL}(P) = e^{H(P)}
 $$
 
 Equivalently, when entropy is measured in bits:
 
 $$
-\operatorname{PPL}(P) = 2^{H_2(P)}
+\mathrm{PPL}(P) = 2^{H_2(P)}
 $$
 
 In other words, perplexity is derived from the entropy of a probability distribution.
@@ -554,7 +554,7 @@ The adjustment speed is controlled by `mirostat_eta`.
 The surprisal of the token selected at step $t$ is:
 
 $$
-s_t = -\log_2 P(x_t \mid x_{<t})
+s_t = -\log_2 P(x_t \mid x_1,\ldots,x_{t-1})
 $$
 
 It is measured in bits when the logarithm has base 2.
