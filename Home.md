@@ -4,6 +4,8 @@
 
 ## Table of Contents
 
+- [FROM](#from)
+  - [Advanced FROM Usage](#advanced-from-usage)
 - [PARAMETER: Generation and Runtime Parameters](#parameter-generation-and-runtime-parameters)
   - [Sampling Parameters](#sampling-parameters)
   - [Repetition Parameters](#repetition-parameters)
@@ -14,8 +16,6 @@
 - [TEMPLATE](#template)
 - [SYSTEM](#system)
 - [MESSAGE](#message)
-- [FROM](#from)
-  - [Advanced FROM Usage](#advanced-from-usage)
 - [DRAFT](#draft)
 - [PARSER and RENDERER](#parser-and-renderer)
 - [ADAPTER](#adapter)
