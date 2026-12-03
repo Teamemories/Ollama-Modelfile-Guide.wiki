@@ -2,6 +2,12 @@
 
 > `SYSTEM` defines the model's overall behavior through a system prompt.
 
+```dockerfile
+SYSTEM """
+<system mind/defintion>
+"""
+```
+
 **Aspects that can be guided include:**
 
 - Model role
